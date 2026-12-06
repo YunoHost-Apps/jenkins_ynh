@@ -7,7 +7,7 @@ name = "Jenkins"
 description.en = "Extendable continuous integration server"
 description.fr = "Serveur d'intégration continue extensible"
 
-version = "2.592~ynh1"
+version = "2.593~ynh1"
 
 maintainers = [ ]
 
@@ -49,8 +49,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/jenkinsci/jenkins/releases/download/jenkins-2.592/jenkins_2.592_all.deb"
-    sha256 = "870a68bb60d03144181eb145cf0729f8e4e5f7de024a9e558453053520afe101"
+    url = "https://github.com/jenkinsci/jenkins/releases/download/jenkins-2.593/jenkins_2.593_all.deb"
+    sha256 = "a6700e65ecde847f4136ac1228aa862c5a7c1893ca09193b5ec26e2cc987066a"
     format = "whatever"
     extract = false
     rename = "jenkins.deb"
@@ -60,8 +60,8 @@ ram.runtime = "50M"
     autoupdate.needs_manual_tweaks = true
 
     [resources.sources.jenkins-plugin-manager]
-    url = "https://github.com/jenkinsci/plugin-installation-manager-tool/releases/download/2.16.0/jenkins-plugin-manager-2.16.0.jar"
-    sha256 = "b3e9704f8259ec3d0479703039e2ad5a0a15abb97808ad70d5a59ba2fdd73197"
+    url = "https://github.com/jenkinsci/plugin-installation-manager-tool/releases/download/2.17.0/jenkins-plugin-manager-2.17.0.jar"
+    sha256 = "791f4b82363b6ee5686c180cb203237b4452d25154102caa3c960d662714f497"
     format = "whatever"
     extract = false
     rename = "jenkins-plugin-manager.jar"
